@@ -1,0 +1,18 @@
+uvicorn[standard]
+
+# Base de datos
+sqlalchemy
+psycopg2-binary
+
+# Validación y settings
+pydantic
+python-dotenv
+
+# Autenticación
+passlib[bcrypt]
+python-jose[cryptography]
+
+# Upload de archivos
+python-multipart
+
+email-validator
