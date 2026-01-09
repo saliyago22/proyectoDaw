@@ -1,0 +1,151 @@
+.dashboard-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 32px;
+  background: #fff;
+  border-bottom: 1px solid #f1f1f1;
+  font-family: "Inter", sans-serif;
+  width: 100%;
+  box-sizing: border-box;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  margin: 0;
+}
+
+/* LOGO */
+.logo-area img {
+  height: 70px;
+  width: auto;
+  object-fit: contain;
+  margin-right: 8px;
+}
+
+/* CENTRO */
+.center-area {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  flex: 1;
+  justify-content: center;
+}
+
+/* Search bar */
+.search-bar {
+  display: flex;
+  align-items: center;
+  background: #f3f4f6;
+  padding: 10px 18px;
+  border-radius: 40px;
+  width: clamp(260px, 40vw, 520px);
+}
+
+.search-bar input {
+  border: none;
+  background: transparent;
+  outline: none;
+  flex: 1;
+  font-size: 15px;
+  color: #333;
+}
+
+.search-btn {
+  border: none;
+  background: #e83e8c;
+  color: white;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+/* NAV LINKS */
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #222;
+  font-size: 15px;
+  font-weight: 500;
+  transition: 0.2s;
+}
+
+.nav-links a:hover {
+  color: #e83e8c;
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.signup-btn {
+  font-size: 15px;
+  text-decoration: none;
+  color: #333;
+}
+
+.login-btn {
+  background: #0d0d21;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 28px;
+  font-size: 15px;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.header-actions a:hover {
+  opacity: 0.8;
+}
+
+.profile-menu {
+  position: relative;
+}
+
+.avatar {
+  cursor: pointer;
+}
+
+.avatar img {
+  border-radius: 50%;
+}
+
+.dropdown {
+  position: absolute;
+  top: 48px;
+  right: 0;
+  background: #fff;
+  border: 1px solid #eee;
+  border-radius: 12px;
+  padding: 8px 0;
+  min-width: 160px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+  z-index: 1000;
+}
+
+.dropdown a,
+.dropdown button {
+  display: block;
+  width: 100%;
+  padding: 10px 16px;
+  background: none;
+  border: none;
+  text-align: left;
+  font-size: 14px;
+  color: #333;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.dropdown a:hover,
+.dropdown button:hover {
+  background: #f5f5f5;
+}

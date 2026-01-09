@@ -1,0 +1,95 @@
+.sport-wrapper {
+  padding: 28px 40px 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.sport-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(360px, 1fr));
+  gap: 60px 80px;
+  justify-content: center;
+  align-items: start;
+  width: 100%;
+  max-width: 90vw;
+  margin: 0 auto;
+  box-sizing: border-box;
+}
+
+.sport-icon img {
+  width: 80px;
+  height: 80px;
+  background-color: #f5f5f5;
+  object-fit: contain;
+  margin: 0;
+}
+
+.sport-card {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.sport-info {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  height: 80px;
+  width: 100%;
+  gap: 4px;
+  transform: translateY(-2px);
+}
+
+@font-face {
+  font-family: 'OlympicSans';
+  src: url('../../../assets/font/olympicsHeadline/OlympicHeadline-Regular.woff2') format('woff2');
+  font-weight: 900;
+  font-style: normal;
+}
+
+.sport-info h4 {
+  font-size: 20px;
+  font-weight: 900;
+  margin: 0 0 0 0;
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  font-family: 'OlympicSans', 'Open Sans', sans-serif;
+  text-align: start;
+}
+
+.sport-legend {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 32px;
+  margin-top: 40px;
+  font-size: 13px;
+  color: #333;
+  font-weight: 600;
+}
+
+.sport-legend .circle {
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  margin-right: 6px;
+  vertical-align: middle;
+}
+
+.sport-legend .blue {
+  background-color: #3B99F7;
+}
+
+.sport-legend .sky {
+  background-color: #00DFEB;
+}
+
+.sport-legend .yellow {
+  background-color: #FCC603;
+}
